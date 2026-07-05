@@ -1,70 +1,152 @@
-# Getting Started with Create React App
+# 🌤️ WeatherInfo
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and responsive weather application built with **React** that allows users to search for any city and instantly view its current weather conditions using the **OpenWeatherMap API**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📸 Preview
 
-### `npm start`
+![WeatherInfo Preview](assets/preview.png)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Features
 
-### `npm test`
+* 🔍 Search weather by city name
+* 🌡️ Display current temperature in Celsius
+* 🌍 Show country information
+* ☁️ Display weather condition and description
+* 💧 Show humidity level
+* ❌ Error message for:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+  * Empty city name
+  * Invalid city name
+* ⚡ Fast and responsive user interface
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* React
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* OpenWeatherMap API
+* Fetch API
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 📂 Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+WeatherInfo/
+│
+├── public/
+│   ├── index.html
+│
+├── assets/
+│
+├── src/
+│   ├── App.js
+│   ├── index.js
+│   ├── index.css
+│   
+│
+├── package.json
+├── README.md
+├──.gitignore
+└── node_modules
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🚀 Getting Started
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 1. Clone the repository
 
-## Learn More
+```bash
+git clone https://github.com/krishnaBansal-the-dev/WeatherInfo.git
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 2. Navigate to the project
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+cd WeatherInfo
+```
 
-### Code Splitting
+### 3. Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm install
+```
 
-### Analyzing the Bundle Size
+### 4. Start the development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm run dev
+```
 
-### Making a Progressive Web App
+The application will now be available at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```
+http://localhost:5173
+```
 
-### Advanced Configuration
+(If you're using Create React App, run `npm start` instead.)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 🔑 API Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+This project uses the **OpenWeatherMap API**.
 
-### `npm run build` fails to minify
+### Geocoding API
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Used to convert a city name into latitude and longitude.
+
+```
+http://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=1&appid=${API_KEY}
+```
+
+### Current Weather API
+
+Used to fetch live weather information.
+
+```
+https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API_KEY}&units=metric,
+
+```
+
+---
+
+## 📊 Information Displayed
+
+After searching for a city, the application displays:
+
+* Country
+* Temperature (°C)
+* Weather
+* Weather Description
+* Humidity
+
+---
+
+## ⚠️ Error Handling
+
+The application gracefully handles common user errors such as:
+
+* Empty input
+* Invalid city names
+* No matching results returned from the API
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Krishna Bansal(B.Tech 2nd Year CSE student at MNNIT ALLAHABAD)**
+
+If you found this project useful, consider giving it a ⭐ on GitHub!
